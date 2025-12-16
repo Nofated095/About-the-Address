@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About the Address.</title>
+    <!-- CSS 和 JS 由 Vite 自动注入，无需手动引入 -->
+</head>
+<body class="min-h-screen p-6 md:p-12 flex flex-col justify-center">
+
+    <div class="max-w-3xl mx-auto w-full">
+        <header class="mb-8">
+            <h1 class="font-display text-5xl md:text-6xl tracking-tight leading-none text-[#cad3f5]">
+                About the<br>Address.
+            </h1>
+        </header>
+
+        <div id="ip-box" class="bg-[#363a4f] rounded-2xl p-4 md:p-5 mb-10 shadow-lg w-fit max-w-full overflow-y-hidden overflow-x-auto flex items-center transition-all duration-300">
+            <!-- 初始状态不需要骨架屏了，因为数据是立即到达的 -->
+            <span id="ip-display" class="text-3xl md:text-5xl text-[#cad3f5] font-medium tracking-wide whitespace-nowrap">
+                <!-- SSR 将直接填充内容到这里 -->
+            </span>
+        </div>
+
+        <div class="text-sm md:text-base leading-relaxed overflow-x-auto p-1">
+            <pre><code id="json-display" class="block whitespace-pre"></code></pre>
+        </div>
+    </div>
+
+    <!-- 关键占位符：服务器会把数据替换到这行注释的位置 -->
+    <!--__DATA_PLACEHOLDER__-->
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>

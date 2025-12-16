@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/* Catppuccin Macchiato 配色 & 全局样式 */
+:root {
+  --ctp-base: #24273a;
+  --ctp-surface0: #363a4f;
+  --ctp-surface1: #494d64;
+  --ctp-text: #cad3f5;
+  --ctp-blue: #8aadf4;
+  --ctp-green: #a6da95;
+  --ctp-peach: #f5a97f;
+  --ctp-mauve: #c6a0f6;
+  --ctp-overlay2: #939ab7;
+}
+
+body {
+  background-color: var(--ctp-base);
+  color: var(--ctp-text);
+  font-family: 'Red Hat Mono', monospace; /* 默认字体 */
+}
+
+/* 字体类名映射 (配合 Tailwind) */
+.font-display {
+  font-family: 'Red Hat Display', sans-serif;
+  font-weight: 400;
+}
+
+/* JSON 高亮颜色 */
+.json-key { color: var(--ctp-blue); } 
+.json-string { color: var(--ctp-green); } 
+.json-number { color: var(--ctp-peach); } 
+.json-boolean { color: var(--ctp-mauve); } 
+.json-null { color: var(--ctp-overlay2); }
+
+/* 滚动条样式 */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--ctp-surface1); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--ctp-overlay2); }
